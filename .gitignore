@@ -1,0 +1,9 @@
+.env
+config.json
+*.skill
+__pycache__/
+*.pyc
+build/
+dist/
+*.epub
+*.mobi
